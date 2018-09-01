@@ -30,3 +30,6 @@ Material Design
 
 ## Room Library
 - [Android Architecture Components - Room and Kotlin](https://medium.com/mindorks/android-architecture-components-room-and-kotlin-f7b725c8d1d)
+
+## Picasso Library
+- [Picasso] http://square.github.io/picasso/

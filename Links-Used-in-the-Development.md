@@ -26,10 +26,11 @@ Material Design
 -   [Material Design Cards](https://google-developer-training.gitbooks.io/android-developer-fundamentals-course-practicals/content/en/Unit%202/52_p_material_design_cards_and_the_fab.html)
 
 ## Network State Monitoring
--   [Conection Status](https://viralpatel.net/blogs/android-internet-connection-status-network-change/)
+-   [Connection Status](https://viralpatel.net/blogs/android-internet-connection-status-network-change/)
+-   [Connection Status Monitor with Snackbar feedback](http://devdeeds.com/android-kotlin-listen-to-internet-connection-using-broadcastreceiver/)
 
 ## Room Library
-- [Android Architecture Components - Room and Kotlin](https://medium.com/mindorks/android-architecture-components-room-and-kotlin-f7b725c8d1d)
+-   [Android Architecture Components - Room and Kotlin](https://medium.com/mindorks/android-architecture-components-room-and-kotlin-f7b725c8d1d)
 
 ## Picasso Library
-- [Picasso](http://square.github.io/picasso/)
+-   [Picasso](http://square.github.io/picasso/)

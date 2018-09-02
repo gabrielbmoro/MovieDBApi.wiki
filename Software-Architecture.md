@@ -1,0 +1,1 @@
+![alt text](https://github.com/tido4410/moviedatabaseapi/blob/master/img/architecture.png)

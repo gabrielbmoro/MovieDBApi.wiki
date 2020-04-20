@@ -1,4 +1,4 @@
-## Welcome to the moviedatabaseapi wiki!
+## Welcome to the MovieDBApi wiki :)
 
 ### Summary
 

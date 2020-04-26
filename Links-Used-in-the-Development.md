@@ -23,3 +23,7 @@
 
 ## Glide Library
 -   [Glide](https://github.com/bumptech/glide)
+
+## Tests
+-   [Unit testing](https://developer.android.com/training/testing/unit-testing)
+-   [UI Tests](https://developer.android.com/training/testing/ui-testing/espresso-testing)

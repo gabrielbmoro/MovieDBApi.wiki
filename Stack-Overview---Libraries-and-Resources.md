@@ -1,6 +1,6 @@
 | Type                 | Current Implementation  | Google recommendation |
 |----------------------|:-----------------------:|:---------------------:|
-| Architecture         | MVVM                    | ok                    |
+| Architecture         | MVVM                    | MVVM                  |
 | Dependency Injection | Koin                    | Dagger                |
 | Load Images          | Glide                   | -                     |
 | View Binding         | Kotlin Synthatics       | Data Binding          |

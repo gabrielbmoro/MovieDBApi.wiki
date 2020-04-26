@@ -11,3 +11,4 @@
 | UI Tests             | Expresso, Truth         | Expresso, Truth       |
 | Network calls        | Retrofit                | ?                     |
 | Json converter       | Retrofit - Gson         | ?                     |
+| Persistence          | Room                    | Room                  |
